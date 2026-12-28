@@ -29,3 +29,4 @@ Then visit `http://localhost:8000`.
 
 ## Recommended production next step
 Build a backend using FastAPI + PostgreSQL, implement account/authentication and admin review, then add compliant source connectors (official portals, RSS, licensed APIs and permitted public pages). Every extracted project fact should retain source URL, publication date, extraction timestamp and verification status.
+MYCI GitHub Auto Deployment Test
