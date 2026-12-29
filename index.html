@@ -112,12 +112,15 @@
     <div class="login-modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
       <button class="modal-close" id="loginClose" aria-label="Close">×</button>
       <div class="modal-mark">MY<span>CI</span></div><div class="eyebrow dark">MEMBER ACCESS</div><h2 id="loginTitle" data-i18n="loginTitle">Welcome back.</h2><p data-i18n="loginText">Sign in to save projects and access deeper market intelligence.</p>
-      <form id="loginForm"><label data-i18n="emailLabel">Email address</label><input type="email" required placeholder="name@company.com"><label data-i18n="passwordLabel">Password</label><input type="password" required minlength="8" placeholder="At least 8 characters"><button class="primary-btn full" type="submit" data-i18n="signIn">Sign in</button></form>
+      <form id="loginForm"><label data-i18n="emailLabel">Email address</label><input id="authEmail" type="email" required autocomplete="email" placeholder="name@company.com"><label data-i18n="passwordLabel">Password</label><input id="authPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters"><button class="primary-btn full" id="authSubmit" type="submit" data-i18n="signIn">Sign in</button></form>
       <div class="form-foot"><span data-i18n="noAccount">New to MYCI?</span> <button id="registerToggle" data-i18n="createAccount">Create an account</button></div>
-      <p class="demo-warning" data-i18n="authNotice">Demo interface only. Account creation and authentication are not connected.</p>
+      <p class="demo-warning" id="authMessage" data-i18n="authNotice">Sign in or create an account with your email address.</p>
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
   <script src="app.js"></script>
+  <script src="auth.js"></script>
 </body>
 </html>

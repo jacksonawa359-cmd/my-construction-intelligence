@@ -38,8 +38,6 @@ document.getElementById("newsSearch").addEventListener("input",renderNews);docum
 document.getElementById("projectSearch").addEventListener("input",renderProjects);document.getElementById("projectState").addEventListener("change",renderProjects);document.getElementById("projectStatus").addEventListener("change",renderProjects);
 const modal=document.getElementById("loginModal");document.getElementById("loginOpen").addEventListener("click",()=>modal.hidden=false);document.getElementById("loginClose").addEventListener("click",()=>modal.hidden=true);modal.addEventListener("click",e=>{if(e.target===modal)modal.hidden=true});
 let toastTimer;function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2800)}
-document.getElementById("loginForm").addEventListener("submit",e=>{e.preventDefault();toast(t("loginDemo"))});
-document.getElementById("registerToggle").addEventListener("click",()=>toast(t("registerDemo")));
 document.getElementById("mobileMenu").addEventListener("click",()=>document.querySelector(".main-nav").classList.toggle("open"));
 document.getElementById("dateLine").textContent=new Intl.DateTimeFormat("en-MY",{dateStyle:"medium"}).format(new Date()).toUpperCase();
 applyLanguage();
